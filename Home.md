@@ -2,4 +2,4 @@ Welcome to the tedxgeorgiatech.com wiki!
 
 If you're reading this, you're working as part of TEDxGeorgiaTech's organizing team or you're just a curious traveler who stumbled upon the documentation for our website. Either way, hopefully you leave this site with a better understanding of our IT offerings. 
 
-[[Main Site|main-site]] 
+[[Main Site|main-website]] 
