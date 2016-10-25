@@ -1,6 +1,15 @@
 Our ticketing portal is a version of [Alf.io](https://alf.io) hosted on [Heroku](https://heroku.com) and backed by Heroku Postgres. If you need direct access to this instance or want to take it over, please get in contact with [Akshay Easwaran](https://github.com/akeaswaran). 
 
 Provided below is a guide to common functions and quirks on the ticketing portal.
+- [Overview](#overview)
+- [Creating an Event](#creating-an-event)
+- [Viewing Event Details](#viewing-event-details)
+- [Email and Plugin Logs](#email-and-plugin-logs)
+- [Event Check-In](#event-check-in)
+- [Administrator Configuration](#administrator-configuration)
+- [Known System Quirks](#known-system-quirks)
+
+---
 
 ## Overview
 
@@ -21,3 +30,18 @@ After this, determine what data you want to collect from people who register. By
 After you've finished filling in all of this information, click Save at the bottom of the page. Sometimes, depending on your screen size, this button is hidden off to the right size - if that is the case, scroll to right to make it visible. If all of your information is valid, your event will be saved and you will be taken to the event's detail page; if not, you'll remain on the same event creation page and the field with an error will be outlined in red. However, sometimes, the page will not scroll up to the exact location of the error; in this case, you may have to go field by field and look for which one is empty or invalid. Once the event is saved, you must publish the event using the "Publish" button on the event detail page in order to make it appear under our event listings on https://tedxgt-ticketing.herokuapp.com/.  
 
 ## Viewing Event Details
+_Coming soon..._
+
+## Email and Plugin Logs
+_Coming soon..._
+
+## Event Check-In
+_Coming soon..._
+
+## Administrator Configuration 
+_Coming soon..._
+
+## Known System Quirks
+_Coming soon..._
+
+_Found any? [Add them to this page](https://github.com/tedxgeorgiatech/tedxgeorgiatech.github.io/wiki/Ticketing-Portal/_edit)._
