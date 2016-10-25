@@ -1,3 +1,1 @@
-# The Main Site
-
 Our main site is created from simple HTML and CSS with some Sass configuration. If you're interested in making changes to the site, you'll want to edit [index.html](https://github.com/tedxgeorgiatech/tedxgeorgiatech.github.io/blob/master/index.html). The code inside is mostly copied from other places and pretty simple to understand (for the most part). You can copy, paste, and then edit existing divs to add new slides to the carousel or new sections to the site.
